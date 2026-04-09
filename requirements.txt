@@ -1,0 +1,9 @@
+ultralytics
+opencv-python
+flask
+easyocr
+pandas
+sqlalchemy
+supervision
+playsound==1.2.2
+

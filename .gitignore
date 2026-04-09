@@ -1,0 +1,30 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Dataset folder
+dataset/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# App-specific folders
+app/__pycache__/
+app/uploads/
+
+# General uploads (if anywhere else)
+uploads/
+
+# Model weights (optional - if large)
+*.pt
+*.pth
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
